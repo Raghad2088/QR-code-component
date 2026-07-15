@@ -1,0 +1,82 @@
+:root {
+  /* colors */
+  --card-color: hsl(0, 0%, 100%);
+  --background-color-: hsl(212, 45%, 89%);
+  --paragraph-color-: hsl(216, 15%, 48%);
+  --h2-color-: hsl(218, 44%, 22%);
+  /* Font type */
+  --font-family: "Outfit", sans-serif;
+  /* Typograph */
+
+  /* Spacing & Sizes ( All in rem) */
+  --min-height-: 100vh;
+  --radius-: 0.9375rem;
+  --max-width-card: 18.75rem;
+  --margin-bottom: 1rem;
+  --padding-: 1rem;
+  --paragraph-font-size: 1rem;
+  --h2-font-size: 1.3rem;
+  --line-height: 1.4;
+  --container-padding: 1.25rem;
+  --text-padding-: 0 0.5rem;
+  --h2-margin-: 0.75rem;
+  --para-margin-: 0.5rem;
+}
+
+html {
+  box-sizing: border-box;
+}
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-color-);
+  line-height: var(--line-height);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: var(--min-height-);
+  padding: var(--container-padding);
+}
+
+.card-container {
+  background-color: var(--card-color);
+  width: 100%;
+  max-width: var(--max-width-card);
+  border-radius: var(--radius-);
+  padding: var(--padding-);
+  box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.04);
+}
+
+.qr-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-);
+  margin-bottom: var(--margin-bottom);
+}
+
+h2 {
+  text-align: center;
+  font-size: var(--h2-font-size);
+  font-weight: 700;
+  color: var(--h2-color-);
+  margin-bottom: var(--h2-margin-);
+  padding: var(--text-padding-);
+}
+p {
+  text-align: center;
+  font-size: var(--paragraph-font-size);
+  font-weight: 400;
+  color: var(--paragraph-color-);
+  padding: var(--text-padding-);
+  margin-bottom: var(--para-margin-);
+}
